@@ -1,10 +1,10 @@
-# Qué se pide
+##  Qué se pide
 Se pide construir la clase Buscador a partir de la indexación generada en la práctica anterior
 (IndexadorHash), implementando los modelos DFR y BM25.
 Se valorará la eficiencia de la implementación, especialmente cualquier modificación en la
 representación interna (parte privada de las clases) o el algoritmo utilizado.
 
-# Modelo de similitud Deviation From Ramdomness (DFR)
+##  Modelo de similitud Deviation From Ramdomness (DFR)
 
 ![DFR](https://github.com/jgm88/SearchEngine/blob/master/imgs/1.PNG)
 
@@ -27,7 +27,7 @@ pregunta q que realiza el usuario
 * t es la razón entre la frecuencia del término en la colección y la cantidad de
 documentos en la colección
 
-# Modelo de similitud Okapi BM25
+##  Modelo de similitud Okapi BM25
 
 ![](https://github.com/jgm88/SearchEngine/blob/master/imgs/2.PNG)
 
